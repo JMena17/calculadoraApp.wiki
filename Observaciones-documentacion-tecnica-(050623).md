@@ -7,4 +7,5 @@ En el requerimiento tecnico tomar en cuenta lo siguiente:
 
 * Que version de Android se debe de considerar para seleccionar la API.
 * Que API se va a seleccionar para el proyecto.
+* Que lenjuage de programacion se va a utilizar.
 
