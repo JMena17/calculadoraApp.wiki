@@ -1,6 +1,7 @@
 En el requerimiento funcional tomar en cuenta lo siguiente:
 
 * Que pasara en el caso de los numeros negativos?
+* Inlcuir la funcionalidad de conversion de datos.
 
 En el requerimiento tecnico tomar en cuenta lo siguiente:
 
